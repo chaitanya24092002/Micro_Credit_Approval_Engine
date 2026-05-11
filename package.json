@@ -1,0 +1,16 @@
+{
+  "name": "micro-credit-approval-engine",
+  "private": true,
+  "description": "Monorepo: API (server) + UI (client)",
+  "workspaces": ["server", "client"],
+  "scripts": {
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "start:server": "npm start -w server",
+    "seed": "npm run seed -w server",
+    "build:client": "npm run build -w client"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
